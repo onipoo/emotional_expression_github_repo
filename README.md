@@ -32,9 +32,8 @@ We encourage researchers and enthusiasts to explore the models, replicate our fi
 
 ## Questions & Contact
 
-If you have any questions, feedback, or suggestions about this research, please feel free to:
+If you have any questions, feedback, or suggestions about this research, please feel free to contact me.
 
-1.  **Open an Issue (Recommended):** You can start a public discussion by [opening an issue in this repository](https://github.com/your-username/emotional_expression_github_repo/issues). This is the preferred method as it allows the conversation to be shared with others.
-2.  **Contact via Email:** For private inquiries, you can reach me at `your-email [at] example.com`.
+*   **Email:** `onipoobg@gmail.com`
 
 ---
